@@ -224,14 +224,15 @@ The scripts folder contains the Python scripts used to automate format conversio
 
 # Contributors
 
-- [Péter Horváth](https://github.com/luhpeg): workflow, project coordination, annotation scheme
-- Szilárd Tátrai: principal investigator, annotation scheme
-- Gábor Simon: annotation scheme
-- Róbert Kopcsák: annotation
-- Noémi Prótár: annotation
-- Kata Heller: annotation
-- Emese K. Molnár: annotation
-- Márton Mészáros: speech-to-text recognition
+- [Péter Horváth](https://github.com/luhpeg): annotation design, workflow design, data processing, project coordination
+- Róbert Kopcsák: data collection, annotation, methodology
+- Noémi Prótár: data collection, annotation, methodology
+- Kata Heller: annotation, methodology
+- Emese K. Molnár: annotation, methodology
+- Gábor Simon: conceptualization, annotation design
+- Márton Mészáros: data collection, speech-to-text recognition
+- Szilárd Tátrai: conceptualization, annotation design, project leadership
+
 - We are grateful to the other members of the Research Group in Stylistics at Eötvös Loránd University, who contributed ideas to the annotation scheme and participated in the test annotations.
 
 
