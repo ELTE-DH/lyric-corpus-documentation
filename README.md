@@ -236,6 +236,11 @@ The scripts folder contains the Python scripts used to automate format conversio
 - We are grateful to the other members of the Research Group in Stylistics at Eötvös Loránd University, who contributed ideas to the annotation scheme and participated in the test annotations.
 
 
+# Citing:
+
+Zenodo: https://doi.org/10.5281/zenodo.17445172
+
+
 # Funding
 
 The corpus building was supported by the project No. K-137659 (_Corpus-based cognitive poetic research on person marking constructions_) of the National Research, Development and Innovation Office of Hungary.
